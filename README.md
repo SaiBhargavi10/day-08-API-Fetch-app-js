@@ -4,7 +4,8 @@
 A web app that fetches and displays country information using a public API.
 
 ## API Used
-https://restcountries.com/v3.1/all
+"https://restcountries.com/v3.1/all?fields=name,capital,region,population,flags"
+
 
 ## Features
 - Fetch country data

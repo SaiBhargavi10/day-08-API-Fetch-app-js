@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f5;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.status {
+  text-align: center;
+  margin: 20px;
+  font-size: 18px;
+}
+
+.countries-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.country {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.country img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.country-info {
+  padding: 15px;
+}
+
+.country-info h3 {
+  margin: 0 0 8px;
+}
+
+.country-info p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #444;
+}
